@@ -7,8 +7,6 @@ If you experience any issues upgrading to the latest version of Krono follow the
 
 3. Import the project 
 
-![ogey](https://imgur.com/a/GLV6UVV)
-
 4. Let the build completely finish, status bar is at the bottom of Android studio
 
 Following any issues after this, attempt using the option to invalidate the cache and rebuild.
